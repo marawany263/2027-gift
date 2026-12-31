@@ -1,7 +1,7 @@
 const CONFIG = {
   startDate: new Date(
     Date.now() - (
-      (((1 * 365 + 10 * 30 + 24) * 24 + 5) * 60 + 4) * 60 + 35
+      (((0 * 365 + 10 * 30 + 24) * 24 + 5) * 60 + 4) * 60 + 35
     ) * 1000
   ).toISOString(),
   promises: [
